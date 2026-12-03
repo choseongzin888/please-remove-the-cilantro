@@ -37,3 +37,4 @@ code/11_regression.ipynb
 code/12_sensitivity.ipynb
 
 # 최종 보고서 위치
+docs/14_final_report.md
