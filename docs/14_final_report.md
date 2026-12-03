@@ -124,18 +124,20 @@ S1에서는 주 분석과 같은 음의 관련성이 유지되었다. S-PR에서
 
 그러므로 스마트폰 사용시간과 학업성적의 관계를 해석할 때는 사용시간 구간과 이용 목적을 함께 고려할 필요가 있으며, 본 연구 결과는 인과관계가 아닌 통계적 관련성으로 해석해야 한다.
 
-## 6. 코드 순서
-code/05_table1.ipynb
+## 6. 재현 정보
 
-code/07_table1.ipynb
+본 연구는 질병관리청의 제21차(2025년) 청소년건강행태조사 원시자료를 활용하였다.
 
-code/09_data_check.ipynb
+- 자료명: 제21차(2025년) 청소년건강행태조사 원시자료
+- 공식 누리집: https://www.kdca.go.kr/yhs/
+- 참고 지침서: 청소년건강행태조사 원시자료 이용지침서(2005~2025년)
+- 참고 쪽 번호: PDF 3쪽(공식 누리집 안내), 본문 15쪽(PDF 17쪽, 원시자료 제공 형식)
 
-code/10_table1.ipynb
+분석 재현을 위한 노트북은 다음과 같다.
 
-code/11_regression.ipynb
-
-code/12_sensitivity.ipynb
+- Table 1: `code/10_table1.ipynb`
+- Table 2: `code/11_regression.ipynb`
+- Table 3: `code/12_sensitivity.ipynb`
 
 ## 7. 역할 분담
 
