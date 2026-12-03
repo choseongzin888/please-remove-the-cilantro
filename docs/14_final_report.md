@@ -139,6 +139,8 @@ S1에서는 주 분석과 같은 음의 관련성이 유지되었다. S-PR에서
 - Table 2: `code/11_regression.ipynb`
 - Table 3: `code/12_sensitivity.ipynb`
 
+-분석을 재현하려면 질병관리청 공식 누리집에서 제21차(2025년) 청소년건강행태조사 원시자료를 내려받아 개인 Google Drive의 `MyDrive/hdac_data/`에 저장한다. 이후 Google Colab에서 `code/10_table1.ipynb`, `code/11_regression.ipynb`, `code/12_sensitivity.ipynb`를 순서대로 열어 처음부터 실행하면 Table 1~3을 확인할 수 있다.
+
 ## 7. 역할 분담
 
 # 7팀 주차별 역할 분담 (9-14주차)
